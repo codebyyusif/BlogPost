@@ -31,6 +31,11 @@ def post (request,slug):
 def about (request):
     return render(request, 'about_page.html')
 
+def yusif (request):
+    return render(request, 'yusif.html')
+
+
+
 def search(request):
     queryset = Post.objects.all()
     query = request.GET.get('q')
@@ -62,3 +67,8 @@ def allposts(request):
         'posts': posts,
     }
     return render(request, 'all_posts.html', context)
+
+from django.shortcuts import render
+
+def yusif(request):
+    return render(request, 'yusif.html')
